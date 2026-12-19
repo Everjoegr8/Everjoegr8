@@ -19,6 +19,7 @@ My background joins mechanics, electronics and code, so I can wire **Arduino and
 <a href="https://github.com/Everjoegr8/fixmycircuit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fixmycircuit-dark.svg"><img src="assets/fixmycircuit-light.svg" width="274" alt="FixMyCircuit: an offline workbench for phone repair technicians"></picture></a>
 <a href="https://github.com/Everjoegr8/findriva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findriva-dark.svg"><img src="assets/findriva-light.svg" width="274" alt="Findriva: gets a business found online, then checks that every fix worked"></picture></a>
 <a href="https://paycal-two.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paycal-dark.svg"><img src="assets/paycal-light.svg" width="274" alt="PayCal: shows what a foreign payment really costs in naira"></picture></a>
+<a href="https://cheta.com.ng"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cheta-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/cheta-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cheta-wide-dark.svg"><img src="assets/cheta-wide-light.svg" width="832" alt="Cheta: a private archive that keeps a family's tree, photos and voices for the generations to come"></picture></a>
 </div>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-bench-dark.svg"><img src="assets/head-bench-light.svg" height="30" alt="On the bench now"></picture></h3>

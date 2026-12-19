@@ -163,12 +163,31 @@ const PRODUCTS = [
   { id: 'paycal', name: 'PayCal', lines: ['Shows what a foreign payment', 'really costs in naira.'], foot: 'paycal-two.vercel.app',
     art: () => `<g class="a"><circle cx="44" cy="48" r="26" fill="${I}"/>${type('$', 44, 61, 37, 'bold', NIGHT, 'middle')}</g><g class="b"><circle cx="75" cy="80" r="26" fill="${YEL}"/>${type('N', 75, 91, 31, 'bold', NIGHT, 'middle')}<path d="M59 77h32M59 84h32" stroke="${NIGHT}" stroke-width="3"/></g>`,
     css: '@keyframes k{0%,35%,100%{transform:none}50%,85%{transform:translate(31px,0)}}@keyframes j{0%,35%,100%{transform:none}50%,85%{transform:translate(-31px,0)}}.a{animation:k 8s ease-in-out infinite}.b{animation:j 8s ease-in-out infinite}' },
+  { id: 'cheta', name: 'Cheta', lines: ["Keeps a family's tree, photos", 'and voices for generations.'], foot: 'cheta.com.ng',
+    art: () => `<path d="M59 40V60M32 78V60H86V78" ${s}/><circle class="a" cx="59" cy="33" r="15" fill="${YEL}"/><circle cx="32" cy="88" r="14" fill="${I}"/><circle cx="86" cy="88" r="14" fill="${I}"/>`,
+    css: '@keyframes k{0%,100%{transform:none}50%{transform:scale(1.18)}}.a{transform-origin:59px 33px;animation:k 3.5s ease-in-out infinite}' },
 ];
 function card(p, t, i) {
   const W = 274, H = 142, tile = rr(15, 14, 52, 52, 11);
   return svg(W, H, `${p.name}. ${p.lines.join(' ')}`, glassDefs(W, H, t) + `<defs>${grad('i', 20, 20, 98, 105, t.a, t.b)}${grad('te', 15, 14, 67, 66, t.a, t.b)}<clipPath id="tl"><path d="${tile}"/></clipPath></defs>` + glass(W, H, t, i * .7) +
     `<g clip-path="url(#tl)"><path d="${tile}" fill="url(#te)" opacity="${t.tile}"/><g transform="translate(14.5 12.5) scale(.45)">${p.art(t)}</g></g><path d="${tile}" fill="none" stroke="url(#te)" stroke-width="1.5"/>` +
     type(p.name, 80, 37, 19, 'bold', t.text) + type(p.foot, 80, 57, Math.min(13, fit(p.foot, 'text', 182)), 'text', t.soft) + p.lines.map((l, j) => type(l, 16, 93 + j * 20, 15, 'text', t.text)).join(''), runCss + p.css);
+}
+
+// Cheta spans the row under the other six: the family lights up generation by generation, then a recorded voice plays.
+function familyCard(p, t, i) {
+  const W = 840, H = 142, tile = rr(22, 19, 58, 58, 12), alt = `${p.name}. ${p.lines.join(' ')}`;
+  const people = [[404, 71, 19, 0], [490, 40, 14, 1], [490, 102, 14, 1], [570, 24, 10.5, 2], [570, 56, 10.5, 2], [570, 86, 10.5, 2], [570, 118, 10.5, 2]];
+  const ties = [['M423 71H450V40H476M450 71V102H476', 1], ['M504 40H532V24H559M532 40V56H559', 2], ['M504 102H532V86H559M532 102V118H559', 2]];
+  const person = ([x, y, r, g]) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="${t.chip}" stroke="${t.line}" stroke-width="2"/><g class="who" style="animation-delay:${g * .6}s"><circle r="${r}" fill="${t.panel2}" stroke="${g ? 'url(#i)' : YEL}" stroke-width="2.5"/><circle cy="${n(-r * .26)}" r="${n(r * .3)}" fill="${g ? t.text : YEL}"/><path d="M${n(-r * .52)} ${n(r * .56)}q0 ${n(-r * .5)} ${n(r * .52)} ${n(-r * .5)}t${n(r * .52)} ${n(r * .5)}z" fill="${g ? t.text : YEL}"/></g></g>`;
+  let voice = '';
+  for (let b = 0; b < 17; b++) { const h = 6 + 26 * Math.abs(Math.sin(b * 1.7) * Math.cos(b * .6)); voice += `<path class="bar" style="animation-delay:${n((b * 37 % 10) * -.12)}s;transform-origin:0 71px" d="M${n(672 + b * 7.8)} ${n(71 - h / 2)}v${n(h)}" stroke="${b % 5 ? 'url(#v)' : YEL}" stroke-width="3.5" stroke-linecap="round"/>`; }
+  return svg(W, H, alt, glassDefs(W, H, t) + `<defs>${grad('i', 400, 0, 590, 142, t.a, t.b)}${grad('v', 660, 0, 810, 0, t.a, t.b)}${grad('te', 22, 19, 80, 77, t.a, t.b)}${grad('ti', 20, 20, 98, 105, t.a, t.b)}<clipPath id="tl"><path d="${tile}"/></clipPath></defs>` + glass(W, H, t, i * .7) +
+    `<g clip-path="url(#tl)"><path d="${tile}" fill="url(#te)" opacity="${t.tile}"/><g transform="translate(21.5 18) scale(.5)">${p.art(t).replaceAll(I, 'url(#ti)')}</g></g><path d="${tile}" fill="none" stroke="url(#te)" stroke-width="1.5"/>` +
+    type(p.name, 94, 45, 22, 'bold', t.text) + type(p.foot, 94, 66, 14, 'text', t.soft) + p.lines.map((l, j) => type(l, 23, 102 + j * 20, 15.5, 'text', t.text)).join('') +
+    ties.map(([d]) => `<path d="${d}" fill="none" stroke="${t.line}" stroke-width="2.5"/>`).join('') + ties.map(([d, g]) => `<path class="tie" pathLength="100" style="animation-delay:${n(g * .6 - .4)}s" d="${d}" fill="none" stroke="url(#i)" stroke-width="2.5"/>`).join('') + people.map(person).join('') +
+    `<path d="${rr(622, 46, 194, 50, 25)}" fill="${t.chip}" stroke="${t.line}" stroke-width="1.5"/><circle cx="647" cy="71" r="14" fill="${YEL}"/><path d="M643 64l10.5 7-10.5 7z" fill="${NIGHT}"/>${voice}`,
+    runCss + p.css + `.who{animation:who 9s infinite both}@keyframes who{0%,3%{opacity:0}9%,92%{opacity:1}99%,100%{opacity:0}}.tie{stroke-dasharray:100 200;animation:tie 9s ease-out infinite both}@keyframes tie{0%,3%{stroke-dashoffset:101}12%,92%{stroke-dashoffset:0;opacity:1}99%,100%{stroke-dashoffset:0;opacity:0}}.bar{animation:bar 1.1s ease-in-out infinite}@keyframes bar{50%{transform:scaleY(.3)}}`);
 }
 
 /* ---------- stack board ---------- */
@@ -276,7 +295,10 @@ const data = digest(await load());
 mkdirSync(join(root, 'assets'), { recursive: true });
 save('pass.svg', pass(false)); save('pass-mobile.svg', pass(true));
 for (const [name, t] of Object.entries(THEMES)) {
-  PRODUCTS.forEach((p, i) => save(`${p.id}-${name}.svg`, card(p, t, i)));
+  PRODUCTS.forEach((p, i) => p.id !== 'cheta' && save(`${p.id}-${name}.svg`, card(p, t, i)));
+  save(`cheta-wide-${name}.svg`, familyCard(PRODUCTS.find((p) => p.id === 'cheta'), t, 6));
+  // On phones the picture fills the column, so the card gets clear margins to match the size of the others.
+  save(`cheta-mobile-${name}.svg`, card(PRODUCTS.find((p) => p.id === 'cheta'), t, 6).replace('width="274" height="142" viewBox="0 0 274 142"', 'width="308" height="142" viewBox="-17 0 308 142"'));
   Object.entries(HEADS).forEach(([id, h]) => save(`head-${id}-${name}.svg`, heading(h, t)));
   Object.entries(CONTACTS).forEach(([id, c], i) => save(`link-${id}-${name}.svg`, button(c, t, i, i < 2)));
   save(`stack-${name}.svg`, stack(t, false)); save(`stack-mobile-${name}.svg`, stack(t, true));
