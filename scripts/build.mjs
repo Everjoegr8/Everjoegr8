@@ -64,7 +64,7 @@ function rosette(R, petals, depth, turns) {
   }
   return d;
 }
-const ROLES = ['Software engineer', 'Systems architect', 'IT consultant', 'Full-stack developer', 'Mechatronics and software', 'Founder, ERATechnologiz'];
+const ROLES = ['Systems architect', 'Mechatronics engineer', 'Software engineer', 'IT consultant', 'Full-stack developer', 'Founder, ERATechnologiz'];
 function typing(x, y, size) {
   const font = 'bold', each = 3.6, total = each * ROLES.length; let defs = '', out = '';
   ROLES.forEach((role, r) => {
@@ -114,7 +114,7 @@ const passCss = `.spin{animation:spin 140s linear infinite}.back{animation-direc
 function pass(mobile) {
   const W = mobile ? 400 : 840, H = mobile ? 552 : 330, foot = H - 46, m = 7, shape = rr(m, m, W - 2 * m, H - 2 * m, 18);
   const [rx, ry, rR] = mobile ? [270, 230, 230] : [610, 120, 270], pale = '#C6CFDB';
-  const alt = 'Gate pass for Everjoe, Egwu Joseph Nnanna, software engineer and systems architect in Lagos, Nigeria. Route: concept, architecture, deployment. The QR code opens his portfolio.';
+  const alt = 'Gate pass for Everjoe, Egwu Joseph Nnanna, mechatronics engineer and systems architect in Lagos, Nigeria. Route: concept, architecture, deployment. The QR code opens his portfolio.';
   const shell = `<defs>${grad('e', 0, 0, W, H, TEAL, VIOLET)}${grad('rt', 40, 0, mobile ? 366 : 560, 0, TEAL, VIOLET)}${grad('st', -80, 0, 80, 0, TEAL, '#A48BFF')}${grad('bg', 0, 0, W * .5, H, '#1B2531', NIGHT)}${grad('nm', 30, 0, mobile ? 370 : 440, 0, '#FFFFFF', '#CFE9FF')}` +
     `<linearGradient id="glow" x2="0" y2="1"><stop stop-color="${YEL}" stop-opacity="0"/><stop offset="1" stop-color="${YEL}" stop-opacity=".4"/></linearGradient><linearGradient id="lamp"><stop stop-color="${YEL}" stop-opacity=".75"/><stop offset="1" stop-color="${YEL}" stop-opacity="0"/></linearGradient><linearGradient id="sh"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>` +
     `<filter id="blur" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter><clipPath id="card"><path d="${shape}"/></clipPath></defs>` +

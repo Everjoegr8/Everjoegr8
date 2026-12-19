@@ -1,14 +1,14 @@
 <div align="center">
-<a href="https://everjoe-dev-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/pass-mobile.svg"><img src="assets/pass.svg" width="840" alt="Gate pass for Everjoe, Egwu Joseph Nnanna: software engineer and IT consultant in Lagos, Nigeria. Route: concept, architecture, deployment. The QR code opens his portfolio."></picture></a>
+<a href="https://everjoe-dev-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/pass-mobile.svg"><img src="assets/pass.svg" width="840" alt="Gate pass for Everjoe, Egwu Joseph Nnanna: mechatronics engineer and systems architect in Lagos, Nigeria. Route: concept, architecture, deployment. The QR code opens his portfolio."></picture></a>
 </div>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark.svg"><img src="assets/head-about-light.svg" height="30" alt="About me"></picture></h3>
 
-I build software that has to be right, like the kind that decides who may walk through a school gate. I run [ERATechnologiz](https://eratechnologiz.com.ng) in Lagos, where I take products from a sketch to a server and then keep them running.
+I'm **Engr. Nnanna Joseph Egwu**, a mechatronics engineer, systems architect and the founder of **[ERA Technologiz](https://eratechnologiz.com.ng)** in Lagos. I design, secure and deploy systems that have to work on the day, across software, embedded hardware and cloud infrastructure. That has meant running IT for the Ebonyi State Health Insurance Summit, with **1,710 enrollees from 171 wards** in one room, and shipping **[TidyMate](https://tidymate.eratechnologiz.com.ng)** on the **Microsoft Store**.
 
-My degree is in mechatronics, so I'm as happy with an Arduino and a relay as with an API and a database. I also founded SmarTechKid, Nexoraft and Fangle.
+My background joins mechanics, electronics and code, so I can wire **Arduino and ESP32** access hardware in the morning and work on the production platforms behind it in the afternoon: **[EduCoreX](https://eratechnologiz.com.ng/products/educorex.html)**, which two schools run on every day, and **[NukiePass](https://nukiepass.com)**, which secures the gate. Through **SmarTechKid** and **Fangle**, I also teach the next wave of young engineers robotics and software.
 
-The pass up there is a working one. Point your phone at it.
+> **Africa must build, secure and export technology.**
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-built-dark.svg"><img src="assets/head-built-light.svg" height="30" alt="What I've built"></picture></h3>
 
