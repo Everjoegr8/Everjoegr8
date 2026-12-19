@@ -24,9 +24,9 @@ My background joins mechanics, electronics and code, so I can wire **Arduino and
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-bench-dark.svg"><img src="assets/head-bench-light.svg" height="30" alt="On the bench now"></picture></h3>
 
 <!-- bench:start -->
-- **[PayCal](https://github.com/Everjoegr8/PayCal)**: Shows what a foreign payment will really cost you: live exchange rates plus card fees, markup and tax, kept separate so you can see each one. <sub>Last pushed 2 December</sub>
-- **[fixmycircuit](https://github.com/Everjoegr8/fixmycircuit)**: Free offline workbench for phone repair technicians. <sub>Last pushed 19 November</sub>
-- **[findriva](https://github.com/Everjoegr8/findriva)**: Gets a business found online: audits its presence, turns each finding into an approved action, then re-checks that the fix worked. <sub>Last pushed 14 November</sub>
+- **[PayCal](https://github.com/Everjoegr8/PayCal)**: Shows what a foreign payment will really cost you: live exchange rates plus card fees, markup and tax, kept separate so you can see each one. <sub>Last pushed 19 December</sub>
+- **[educorexpricelist.github.io](https://github.com/Everjoegr8/educorexpricelist.github.io)**: Web quotation for EduCoreX, a school management platform: scope, pricing and yearly support on one page you can print or save as PDF. <sub>Last pushed 19 December</sub>
+- **[findriva](https://github.com/Everjoegr8/findriva)**: Gets a business found online: audits its presence, turns each finding into an approved action, then re-checks that the fix worked. <sub>Last pushed 19 December</sub>
 <!-- bench:end -->
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-tools-dark.svg"><img src="assets/head-tools-light.svg" height="30" alt="What I work with"></picture></h3>
